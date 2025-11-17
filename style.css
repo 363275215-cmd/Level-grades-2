@@ -1,0 +1,71 @@
+/* Style for the whole page */
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin-top: 50px;
+}
+
+/* Title at the top */
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+}
+#original{
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 6px gray;
+  display: inline-block;
+  height: 50px;
+  margin: 10px;
+  padding: 15px;
+  font-size: 1.1em;
+  line-height: 50px;
+/* for the longer inputs like the negative and positive I just removed the width so that the boxes could just adjust to the letters instead of it having to be a certain width. otherwise the boxes exit the side by side    */
+}
+
+/* displys the button  */
+#run{
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 6px gray;
+  display: inline-block;
+  width: 150px;
+  height: 80px;
+  margin: 10px;
+  padding: 15px;
+  font-size: 1.1em;
+  line-height: 50px;
+}
+
+/*  displays  level */
+#level{
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 6px gray;
+  display: inline-block;
+  height: 50px;
+  margin: 15px;
+  padding: 15px;
+  font-size: 1.1em;
+  line-height: 50px;
+}
+
+/* The button */
+#run{
+  background-color: #4CAF50; /* Green */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 25px;
+  font-size: 1em;
+  margin-top: 15px;
+
+}
+
+/* Progress text under the boxes */
+#progress {
+  color: #333;
+  font-size: 1em;
+  margin-top: 10px;
+}
